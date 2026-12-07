@@ -1,0 +1,8 @@
+{
+  "gameweek": 6,
+  "bank": 0,
+  "free_transfers": 1,
+  "chips_available": ["Wildcard", "Free Hit", "Bench Boost", "Triple Captain"],
+  "chips_used": [],
+  "notes": ""
+}

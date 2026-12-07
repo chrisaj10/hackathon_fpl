@@ -1,0 +1,678 @@
+player,team,price,form,availability,fdr_1,is_home_1,fdr_2,is_home_2,fdr_3,is_home_3,fdr_4,is_home_4,fdr_5,is_home_5
+Benjamin White,Arsenal,5.3,2.0,100,3,0,3,1,3,1,2,0,3,0
+Bruno Guimarães Rodriguez Moura,Arsenal,6.7,2.5,100,3,0,3,1,3,1,2,0,3,0
+Bukayo Saka,Arsenal,9.4,0.0,0,3,0,3,1,3,1,2,0,3,0
+Christos Tzolis,Arsenal,6.1,1.5,100,3,0,3,1,3,1,2,0,3,0
+Cristhian Mosquera,Arsenal,5.1,0.0,100,3,0,3,1,3,1,2,0,3,0
+David Raya Martín,Arsenal,6.2,2.8,100,3,0,3,1,3,1,2,0,3,0
+Declan Rice,Arsenal,7.4,1.8,100,3,0,3,1,3,1,2,0,3,0
+Eberechi Eze,Arsenal,6.2,5.8,100,3,0,3,1,3,1,2,0,3,0
+Ethan Nwaneri,Arsenal,5.4,0.0,0,3,0,3,1,3,1,2,0,3,0
+Ezri Konsa Ngoyo,Arsenal,4.8,2.5,100,3,0,3,1,3,1,2,0,3,0
+Fábio Ferreira Vieira,Arsenal,5.5,0.0,0,3,0,3,1,3,1,2,0,3,0
+Gabriel dos Santos Magalhães,Arsenal,8.1,3.0,100,3,0,3,1,3,1,2,0,3,0
+Gabriel Fernando de Jesus,Arsenal,5.9,0.0,0,3,0,3,1,3,1,2,0,3,0
+Gabriel Martinelli Silva,Arsenal,6.3,0.0,0,3,0,3,1,3,1,2,0,3,0
+Illan Meslier,Arsenal,4.9,0.0,100,3,0,3,1,3,1,2,0,3,0
+Jurriën Timber,Arsenal,6.5,3.5,100,3,0,3,1,3,1,2,0,3,0
+Kai Havertz,Arsenal,7.4,4.0,100,3,0,3,1,3,1,2,0,3,0
+Kepa Arrizabalaga Revuelta,Arsenal,4.9,0.2,100,3,0,3,1,3,1,2,0,3,0
+Martin Ødegaard,Arsenal,6.6,4.8,100,3,0,3,1,3,1,2,0,3,0
+Martín Zubimendi Ibáñez,Arsenal,5.2,0.2,0,3,0,3,1,3,1,2,0,3,0
+Max Dowman,Arsenal,5.2,0.2,100,3,0,3,1,3,1,2,0,3,0
+Mikel Merino Zazón,Arsenal,5.6,2.0,100,3,0,3,1,3,1,2,0,3,0
+Myles Lewis-Skelly,Arsenal,5.3,0.8,100,3,0,3,1,3,1,2,0,3,0
+Noni Madueke,Arsenal,6.2,5.2,100,3,0,3,1,3,1,2,0,3,0
+Piero Hincapié,Arsenal,5.2,1.0,100,3,0,3,1,3,1,2,0,3,0
+Reiss Nelson,Arsenal,5.5,0.0,0,3,0,3,1,3,1,2,0,3,0
+Riccardo Calafiori,Arsenal,5.7,1.8,100,3,0,3,1,3,1,2,0,3,0
+Viktor Gyökeres,Arsenal,7.0,1.0,100,3,0,3,1,3,1,2,0,3,0
+William Saliba,Arsenal,5.9,0.8,100,3,0,3,1,3,1,2,0,3,0
+Aaron Wan-Bissaka,Aston Villa,4.5,2.0,100,2,1,2,0,4,0,3,1,4,1
+Alejandro Garnacho Ferreyra,Aston Villa,5.6,0.0,100,2,1,2,0,4,0,3,1,4,1
+Alysson Edward Franco da Rocha dos Santos,Aston Villa,4.9,6.8,100,2,1,2,0,4,0,3,1,4,1
+Amadou Onana,Aston Villa,4.9,0.0,0,2,1,2,0,4,0,3,1,4,1
+Andrés García,Aston Villa,4.0,0.0,0,2,1,2,0,4,0,3,1,4,1
+Boubacar Kamara,Aston Villa,5.0,2.8,100,2,1,2,0,4,0,3,1,4,1
+Bradley Burrowes,Aston Villa,4.3,0.0,100,2,1,2,0,4,0,3,1,4,1
+Brian Madjo,Aston Villa,5.3,2.5,100,2,1,2,0,4,0,3,1,4,1
+Emiliano Buendía Stati,Aston Villa,5.7,1.0,100,2,1,2,0,4,0,3,1,4,1
+George Hemmings,Aston Villa,4.3,0.2,100,2,1,2,0,4,0,3,1,4,1
+Ian Maatsen,Aston Villa,4.4,2.0,100,2,1,2,0,4,0,3,1,4,1
+Ibrahim Mbaye,Aston Villa,6.0,1.0,100,2,1,2,0,4,0,3,1,4,1
+James Wright,Aston Villa,4.0,0.0,100,2,1,2,0,4,0,3,1,4,1
+Joao Gomes,Aston Villa,5.5,5.2,100,2,1,2,0,4,0,3,1,4,1
+Johan Manzambi,Aston Villa,6.3,3.5,100,2,1,2,0,4,0,3,1,4,1
+John McGinn,Aston Villa,5.5,3.5,100,2,1,2,0,4,0,3,1,4,1
+Kosta Nedeljkovic,Aston Villa,4.0,0.0,0,2,1,2,0,4,0,3,1,4,1
+Lamare Bogarde,Aston Villa,4.8,0.0,100,2,1,2,0,4,0,3,1,4,1
+Leon Bailey,Aston Villa,5.4,0.0,0,2,1,2,0,4,0,3,1,4,1
+Leon Goretzka,Aston Villa,5.9,2.8,100,2,1,2,0,4,0,3,1,4,1
+Lucas Digne,Aston Villa,4.5,0.0,0,2,1,2,0,4,0,3,1,4,1
+Luka Lynch,Aston Villa,4.5,0.0,0,2,1,2,0,4,0,3,1,4,1
+Marco Bizot,Aston Villa,4.5,0.0,100,2,1,2,0,4,0,3,1,4,1
+Matteo Ruggeri,Aston Villa,4.3,0.0,0,2,1,2,0,4,0,3,1,4,1
+Matty Cash,Aston Villa,4.3,1.2,100,2,1,2,0,4,0,3,1,4,1
+Modou Kéba Cissé,Aston Villa,4.5,0.0,100,2,1,2,0,4,0,3,1,4,1
+Nicolas Jackson,Aston Villa,7.2,4.2,100,2,1,2,0,4,0,3,1,4,1
+Ollie Watkins,Aston Villa,7.8,0.0,0,2,1,2,0,4,0,3,1,4,1
+Pau Torres,Aston Villa,4.4,3.5,100,2,1,2,0,4,0,3,1,4,1
+Ross Barkley,Aston Villa,4.9,0.8,100,2,1,2,0,4,0,3,1,4,1
+Samuel Iling-Junior,Aston Villa,5.0,0.0,0,2,1,2,0,4,0,3,1,4,1
+Tammy Abraham,Aston Villa,5.5,0.0,100,2,1,2,0,4,0,3,1,4,1
+Taylor Harwood-Bellis,Aston Villa,4.5,2.2,100,2,1,2,0,4,0,3,1,4,1
+Triston Rowe,Aston Villa,4.0,0.0,100,2,1,2,0,4,0,3,1,4,1
+Tyrone Mings,Aston Villa,4.5,0.0,100,2,1,2,0,4,0,3,1,4,1
+Victor Lindelöf,Aston Villa,4.5,1.8,100,2,1,2,0,4,0,3,1,4,1
+Zion Suzuki,Aston Villa,5.1,2.5,100,2,1,2,0,4,0,3,1,4,1
+Adam Smith,Bournemouth,4.5,3.8,100,2,1,5,0,2,1,3,0,2,0
+Adrien Truffert,Bournemouth,5.4,3.5,100,2,1,5,0,2,1,3,0,2,0
+Alex Scott,Bournemouth,5.9,1.8,100,2,1,5,0,2,1,3,0,2,0
+Alex Tóth,Bournemouth,4.9,0.0,0,2,1,5,0,2,1,3,0,2,0
+Álvaro Rodríguez,Bournemouth,6.0,0.8,100,2,1,5,0,2,1,3,0,2,0
+Amine Adli,Bournemouth,4.8,1.0,100,2,1,5,0,2,1,3,0,2,0
+António João Pereira de Albuquerque Tavares da Silva,Bournemouth,5.2,6.0,100,2,1,5,0,2,1,3,0,2,0
+Bafodé Diakité,Bournemouth,4.9,0.8,100,2,1,5,0,2,1,3,0,2,0
+Ben Gannon-Doak,Bournemouth,4.7,0.5,100,2,1,5,0,2,1,3,0,2,0
+Daniel Jebbison,Bournemouth,5.0,0.0,100,2,1,5,0,2,1,3,0,2,0
+David Brooks,Bournemouth,4.9,0.5,100,2,1,5,0,2,1,3,0,2,0
+Đorđe Petrović,Bournemouth,4.5,4.2,100,2,1,5,0,2,1,3,0,2,0
+Enes Ünal,Bournemouth,5.5,0.0,0,2,1,5,0,2,1,3,0,2,0
+Francisco Evanilson de Lima Barbosa,Bournemouth,6.7,6.0,100,2,1,5,0,2,1,3,0,2,0
+Fraser Forster,Bournemouth,4.0,0.0,100,2,1,5,0,2,1,3,0,2,0
+James Hill,Bournemouth,5.8,7.5,100,2,1,5,0,2,1,3,0,2,0
+Juanlu Sánchez,Bournemouth,4.4,0.0,0,2,1,5,0,2,1,3,0,2,0
+Julián Araujo Zúñiga,Bournemouth,4.4,0.0,0,2,1,5,0,2,1,3,0,2,0
+Julio Soler Barreto,Bournemouth,4.0,0.0,100,2,1,5,0,2,1,3,0,2,0
+Junior Kroupi,Bournemouth,7.3,1.2,100,2,1,5,0,2,1,3,0,2,0
+Justin Kluivert,Bournemouth,5.9,3.8,100,2,1,5,0,2,1,3,0,2,0
+Lewis Cook,Bournemouth,4.9,0.5,100,2,1,5,0,2,1,3,0,2,0
+Marcus Tavernier,Bournemouth,6.9,5.5,100,2,1,5,0,2,1,3,0,2,0
+Michele Di Gregorio,Bournemouth,4.5,0.0,100,2,1,5,0,2,1,3,0,2,0
+Rayan Vitor Simplício Rocha,Bournemouth,6.3,2.5,100,2,1,5,0,2,1,3,0,2,0
+Ryan Christie,Bournemouth,5.0,3.0,100,2,1,5,0,2,1,3,0,2,0
+Tyler Adams,Bournemouth,5.0,3.2,100,2,1,5,0,2,1,3,0,2,0
+Veljko Milosavljevic,Bournemouth,4.9,0.0,100,2,1,5,0,2,1,3,0,2,0
+Will Dennis,Bournemouth,4.0,0.0,0,2,1,5,0,2,1,3,0,2,0
+Aaron Hickey,Brentford,4.4,0.0,0,4,1,3,0,3,1,2,0,2,0
+Antoni Milambo,Brentford,5.0,0.0,0,4,1,3,0,3,1,2,0,2,0
+Benjamin Fredrick,Brentford,4.0,0.0,100,4,1,3,0,3,1,2,0,2,0
+Callum Wilson,Brentford,5.3,3.8,0,4,1,3,0,3,1,2,0,2,0
+Caoimhín Kelleher,Brentford,5.0,4.5,100,4,1,3,0,3,1,2,0,2,0
+Dango Ouattara,Brentford,6.2,7.0,100,4,1,3,0,3,1,2,0,2,0
+El Hadji Malick Diouf,Brentford,4.4,1.0,100,4,1,3,0,3,1,2,0,2,0
+Ellery Balcombe,Brentford,4.0,0.0,100,4,1,3,0,3,1,2,0,2,0
+Fábio Freitas Gouveia Carvalho,Brentford,5.0,2.2,100,4,1,3,0,3,1,2,0,2,0
+Gustavo Nunes Fernandes Gomes,Brentford,4.5,0.0,100,4,1,3,0,3,1,2,0,2,0
+Hákon Rafn Valdimarsson,Brentford,4.4,0.0,100,4,1,3,0,3,1,2,0,2,0
+Igor Thiago Nascimento Rodrigues,Brentford,7.7,-0.5,100,4,1,3,0,3,1,2,0,2,0
+Jaidon Anthony,Brentford,5.9,3.8,100,4,1,3,0,3,1,2,0,2,0
+Jannik Schuster,Brentford,4.4,0.0,100,4,1,3,0,3,1,2,0,2,0
+Josh Dasilva,Brentford,4.8,0.0,100,4,1,3,0,3,1,2,0,2,0
+Kaye Furo,Brentford,4.4,0.0,0,4,1,3,0,3,1,2,0,2,0
+Keane Lewis-Potter,Brentford,5.5,5.5,100,4,1,3,0,3,1,2,0,2,0
+Kevin Schade,Brentford,6.0,2.5,100,4,1,3,0,3,1,2,0,2,0
+Kim Ji-soo,Brentford,4.4,0.0,100,4,1,3,0,3,1,2,0,2,0
+Kristoffer Ajer,Brentford,4.6,6.0,100,4,1,3,0,3,1,2,0,2,0
+Mamadou Sangaré,Brentford,5.3,1.8,100,4,1,3,0,3,1,2,0,2,0
+Mathias Jensen,Brentford,5.4,1.8,100,4,1,3,0,3,1,2,0,2,0
+Michael Kayode,Brentford,4.5,4.5,100,4,1,3,0,3,1,2,0,2,0
+Mikkel Damsgaard,Brentford,5.2,2.0,100,4,1,3,0,3,1,2,0,2,0
+Nathan Collins,Brentford,5.4,0.2,0,4,1,3,0,3,1,2,0,2,0
+Rico Henry,Brentford,4.3,0.0,0,4,1,3,0,3,1,2,0,2,0
+Sepp van den Berg,Brentford,4.9,4.0,100,4,1,3,0,3,1,2,0,2,0
+Vitaly Janelt,Brentford,5.0,4.2,100,4,1,3,0,3,1,2,0,2,0
+Yehor Yarmoliuk,Brentford,4.6,1.2,100,4,1,3,0,3,1,2,0,2,0
+Amario Cozier-Duberry,Brighton,5.0,0.0,0,2,0,3,1,2,1,3,0,3,0
+Bart Verbruggen,Brighton,4.8,5.0,100,2,0,3,1,2,1,3,0,3,0
+Charalampos Kostoulas,Brighton,5.6,1.2,100,2,0,3,1,2,1,3,0,3,0
+Diego Coppola,Brighton,4.5,0.0,100,2,0,3,1,2,1,3,0,3,0
+Diego Gómez Amarilla,Brighton,5.1,4.2,100,2,0,3,1,2,1,3,0,3,0
+Evan Ferguson,Brighton,4.9,0.0,0,2,0,3,1,2,1,3,0,3,0
+Facundo Buonanotte,Brighton,5.0,0.0,0,2,0,3,1,2,1,3,0,3,0
+Femi Azeez,Brighton,5.5,0.2,100,2,0,3,1,2,1,3,0,3,0
+Ferdi Kadıoğlu,Brighton,4.3,3.0,100,2,0,3,1,2,1,3,0,3,0
+Georginio Rutter,Brighton,5.2,1.5,100,2,0,3,1,2,1,3,0,3,0
+Harry Howell,Brighton,4.5,0.0,0,2,0,3,1,2,1,3,0,3,0
+Ibrahim Osman,Brighton,4.9,0.5,100,2,0,3,1,2,1,3,0,3,0
+Igor Julio dos Santos de Paulo,Brighton,4.5,0.0,0,2,0,3,1,2,1,3,0,3,0
+Jack Hinshelwood,Brighton,5.9,1.2,100,2,0,3,1,2,1,3,0,3,0
+Jaouen Hadjam,Brighton,4.5,0.2,100,2,0,3,1,2,1,3,0,3,0
+Jason Steele,Brighton,3.9,0.0,100,2,0,3,1,2,1,3,0,3,0
+João Pedro Loureiro da Costa,Brighton,4.5,2.5,100,2,0,3,1,2,1,3,0,3,0
+José María Andrés Baixauli,Brighton,5.5,2.0,100,2,0,3,1,2,1,3,0,3,0
+Lewis Dunk,Brighton,4.5,1.5,0,2,0,3,1,2,1,3,0,3,0
+Luka Vušković,Brighton,5.4,4.5,100,2,0,3,1,2,1,3,0,3,0
+Malick Yalcouyé,Brighton,4.3,0.2,0,2,0,3,1,2,1,3,0,3,0
+Mats Wieffer,Brighton,4.8,0.2,100,2,0,3,1,2,1,3,0,3,0
+Matt O'Riley,Brighton,5.4,0.0,0,2,0,3,1,2,1,3,0,3,0
+Maxim De Cuyper,Brighton,5.6,3.5,100,2,0,3,1,2,1,3,0,3,0
+Michael Svoboda,Brighton,5.0,0.5,100,2,0,3,1,2,1,3,0,3,0
+Mitoma Kaoru,Brighton,5.9,0.0,0,2,0,3,1,2,1,3,0,3,0
+Nehemiah Oriola,Brighton,4.3,0.0,100,2,0,3,1,2,1,3,0,3,0
+Olivier Boscagli,Brighton,4.5,3.0,100,2,0,3,1,2,1,3,0,3,0
+Pascal Groß,Brighton,6.4,4.8,100,2,0,3,1,2,1,3,0,3,0
+Pascal Struijk,Brighton,4.9,1.5,100,2,0,3,1,2,1,3,0,3,0
+Promise David,Brighton,5.9,0.0,100,2,0,3,1,2,1,3,0,3,0
+Stefanos Tzimas,Brighton,5.4,0.0,25,2,0,3,1,2,1,3,0,3,0
+Tom Watson,Brighton,5.0,0.0,0,2,0,3,1,2,1,3,0,3,0
+Yankuba Minteh,Brighton,5.8,0.8,100,2,0,3,1,2,1,3,0,3,0
+Yasin Ayari,Brighton,5.4,2.2,100,2,0,3,1,2,1,3,0,3,0
+Younes Ibrahim,Brighton,4.5,0.0,100,2,0,3,1,2,1,3,0,3,0
+Zadok Yohanna,Brighton,4.7,0.0,0,2,0,3,1,2,1,3,0,3,0
+Aaron Anselmino,Chelsea,4.5,0.0,0,4,1,5,0,3,1,2,0,2,0
+Benoît Badiashile Mukinayi,Chelsea,4.5,0.0,0,4,1,5,0,3,1,2,0,2,0
+Cole Palmer,Chelsea,9.6,2.0,100,4,1,5,0,3,1,2,0,2,0
+Danny Welbeck,Chelsea,5.7,1.0,100,4,1,5,0,3,1,2,0,2,0
+Dário Luís Essugo,Chelsea,4.5,0.0,0,4,1,5,0,3,1,2,0,2,0
+Emiliano Martínez Romero,Chelsea,4.9,1.2,100,4,1,5,0,3,1,2,0,2,0
+Emmanuel Emegha,Chelsea,4.9,5.8,100,4,1,5,0,3,1,2,0,2,0
+Estêvão Almeida de Oliveira Gonçalves,Chelsea,6.3,3.0,100,4,1,5,0,3,1,2,0,2,0
+Filip Jörgensen,Chelsea,5.0,0.0,0,4,1,5,0,3,1,2,0,2,0
+Geovany Quenda,Chelsea,5.2,0.8,100,4,1,5,0,3,1,2,0,2,0
+Jamie Bynoe-Gittens,Chelsea,5.8,0.0,100,4,1,5,0,3,1,2,0,2,0
+João Pedro Junqueira de Jesus,Chelsea,7.5,0.0,0,4,1,5,0,3,1,2,0,2,0
+Jordan Henderson,Chelsea,4.9,1.8,100,4,1,5,0,3,1,2,0,2,0
+Jorrel Hato,Chelsea,4.4,0.0,0,4,1,5,0,3,1,2,0,2,0
+Josh Acheampong,Chelsea,4.5,1.5,100,4,1,5,0,3,1,2,0,2,0
+Levi Samuels Colwill,Chelsea,4.8,2.2,100,4,1,5,0,3,1,2,0,2,0
+Mahdi Nicoll-Jazuli,Chelsea,4.5,0.0,100,4,1,5,0,3,1,2,0,2,0
+Malo Gusto,Chelsea,4.8,1.0,100,4,1,5,0,3,1,2,0,2,0
+Mamadou Sarr,Chelsea,4.5,0.0,0,4,1,5,0,3,1,2,0,2,0
+Marc Guiu Paz,Chelsea,5.0,0.0,0,4,1,5,0,3,1,2,0,2,0
+Marco Palestra,Chelsea,5.2,0.8,100,4,1,5,0,3,1,2,0,2,0
+Maxence Lacroix,Chelsea,5.8,0.0,0,4,1,5,0,3,1,2,0,2,0
+Mike Penders,Chelsea,4.4,0.5,100,4,1,5,0,3,1,2,0,2,0
+Moisés Caicedo Corozo,Chelsea,5.3,2.8,100,4,1,5,0,3,1,2,0,2,0
+Morgan Rogers,Chelsea,8.1,2.8,100,4,1,5,0,3,1,2,0,2,0
+Olutayo Subuloye,Chelsea,4.0,0.0,100,4,1,5,0,3,1,2,0,2,0
+Pedro Lomba Neto,Chelsea,6.5,3.8,100,4,1,5,0,3,1,2,0,2,0
+Pep Chavarría,Chelsea,4.9,1.5,100,4,1,5,0,3,1,2,0,2,0
+Reece James,Chelsea,5.2,0.0,0,4,1,5,0,3,1,2,0,2,0
+Robert Lynch Sánchez,Chelsea,4.9,0.0,0,4,1,5,0,3,1,2,0,2,0
+Roméo Lavia,Chelsea,5.0,2.2,100,4,1,5,0,3,1,2,0,2,0
+Shumaira Mheuka,Chelsea,4.5,0.0,100,4,1,5,0,3,1,2,0,2,0
+Teddy Sharman-Lowe,Chelsea,4.0,0.0,100,4,1,5,0,3,1,2,0,2,0
+Trevoh Chalobah,Chelsea,5.5,0.0,0,4,1,5,0,3,1,2,0,2,0
+Valentín Barco,Chelsea,5.3,1.0,100,4,1,5,0,3,1,2,0,2,0
+Wesley Fofana,Chelsea,5.0,0.5,100,4,1,5,0,3,1,2,0,2,0
+Aurèle Amenda,Coventry City,3.9,0.0,0,3,0,3,1,4,0,4,1,3,1
+Ben Wilson,Coventry City,4.4,0.0,100,3,0,3,1,4,0,4,1,3,1
+Bobby Thomas,Coventry City,4.0,3.0,100,3,0,3,1,4,0,4,1,3,1
+Brandon Thomas-Asante,Coventry City,5.0,4.8,100,3,0,3,1,4,0,4,1,3,1
+Caleb Yirenkyi,Coventry City,4.7,0.2,75,3,0,3,1,4,0,4,1,3,1
+Carl Rushworth,Coventry City,4.5,3.0,100,3,0,3,1,4,0,4,1,3,1
+Dan Bentley,Coventry City,3.9,0.0,100,3,0,3,1,4,0,4,1,3,1
+Ellis Simms,Coventry City,4.8,0.2,100,3,0,3,1,4,0,4,1,3,1
+Ephron Mason-Clark,Coventry City,5.2,0.2,100,3,0,3,1,4,0,4,1,3,1
+Ethan Pinnock,Coventry City,4.5,3.2,100,3,0,3,1,4,0,4,1,3,1
+Frank Onyeka,Coventry City,4.8,1.0,100,3,0,3,1,4,0,4,1,3,1
+George Shepherd,Coventry City,4.3,0.0,100,3,0,3,1,4,0,4,1,3,1
+Gustavo Hamer,Coventry City,5.2,1.2,100,3,0,3,1,4,0,4,1,3,1
+Haji Wright,Coventry City,5.3,0.0,0,3,0,3,1,4,0,4,1,3,1
+Jack Rudoni,Coventry City,5.0,6.0,100,3,0,3,1,4,0,4,1,3,1
+Jahnoah Markelo,Coventry City,5.0,0.0,0,3,0,3,1,4,0,4,1,3,1
+Jake Bidwell,Coventry City,4.0,0.0,100,3,0,3,1,4,0,4,1,3,1
+Jay Dasilva,Coventry City,4.0,0.2,100,3,0,3,1,4,0,4,1,3,1
+Joel Latibeaudiere,Coventry City,3.9,0.0,100,3,0,3,1,4,0,4,1,3,1
+Josh Eccles,Coventry City,4.8,0.0,0,3,0,3,1,4,0,4,1,3,1
+Kai Andrews,Coventry City,4.5,0.0,0,3,0,3,1,4,0,4,1,3,1
+Kaine Kesler-Hayden,Coventry City,3.9,0.0,100,3,0,3,1,4,0,4,1,3,1
+Liam Kitching,Coventry City,4.0,0.0,0,3,0,3,1,4,0,4,1,3,1
+Loum Tchaouna,Coventry City,5.2,0.2,100,3,0,3,1,4,0,4,1,3,1
+Luke Woolfenden,Coventry City,3.9,0.0,0,3,0,3,1,4,0,4,1,3,1
+Matt Grimes,Coventry City,4.7,1.5,100,3,0,3,1,4,0,4,1,3,1
+Miguel Brau,Coventry City,4.0,0.0,0,3,0,3,1,4,0,4,1,3,1
+Milan van Ewijk,Coventry City,3.9,2.8,100,3,0,3,1,4,0,4,1,3,1
+Norman Bassette,Coventry City,4.5,0.0,0,3,0,3,1,4,0,4,1,3,1
+Oliver Dovin,Coventry City,4.0,0.0,0,3,0,3,1,4,0,4,1,3,1
+Raphael Borges Rodrigues,Coventry City,4.5,0.0,0,3,0,3,1,4,0,4,1,3,1
+Sidiki Cherif,Coventry City,5.0,1.2,100,3,0,3,1,4,0,4,1,3,1
+Stephen Mfuni,Coventry City,4.0,4.0,100,3,0,3,1,4,0,4,1,3,1
+Taiwo Awoniyi,Coventry City,5.4,1.8,0,3,0,3,1,4,0,4,1,3,1
+Tatsuhiro Sakamoto,Coventry City,4.8,3.5,100,3,0,3,1,4,0,4,1,3,1
+Victor Torp,Coventry City,5.3,2.5,100,3,0,3,1,4,0,4,1,3,1
+Yann Gboho,Coventry City,5.5,3.5,100,3,0,3,1,4,0,4,1,3,1
+Adam Wharton,Crystal Palace,5.3,3.5,100,3,0,3,1,3,0,4,1,3,1
+Anan Khalaili,Crystal Palace,5.0,0.8,100,3,0,3,1,3,0,4,1,3,1
+Axel Disasi,Crystal Palace,4.4,1.2,100,3,0,3,1,3,0,4,1,3,1
+Ben Chilwell,Crystal Palace,4.3,-0.2,100,3,0,3,1,3,0,4,1,3,1
+Borna Sosa,Crystal Palace,4.5,0.0,0,3,0,3,1,3,0,4,1,3,1
+Chadi Riad Dnanou,Crystal Palace,4.3,0.0,0,3,0,3,1,3,0,4,1,3,1
+Cheick Doucouré,Crystal Palace,4.7,0.0,100,3,0,3,1,3,0,4,1,3,1
+Chris Richards,Crystal Palace,4.9,2.2,100,3,0,3,1,3,0,4,1,3,1
+Christantus Uche,Crystal Palace,5.0,0.0,0,3,0,3,1,3,0,4,1,3,1
+Daichi Kamada,Crystal Palace,5.0,2.5,100,3,0,3,1,3,0,4,1,3,1
+Darío Osorio,Crystal Palace,5.4,2.2,100,3,0,3,1,3,0,4,1,3,1
+Dean Henderson,Crystal Palace,4.9,2.0,100,3,0,3,1,3,0,4,1,3,1
+Dwight McNeil,Crystal Palace,5.2,1.5,100,3,0,3,1,3,0,4,1,3,1
+Eddie Nketiah,Crystal Palace,5.3,1.8,100,3,0,3,1,3,0,4,1,3,1
+Evann Guessand,Crystal Palace,5.3,1.2,0,3,0,3,1,3,0,4,1,3,1
+Honest Ahanor,Crystal Palace,4.5,0.0,100,3,0,3,1,3,0,4,1,3,1
+Ismaïla Sarr,Crystal Palace,6.2,0.0,0,3,0,3,1,3,0,4,1,3,1
+Jaydee Canvot,Crystal Palace,4.7,0.5,100,3,0,3,1,3,0,4,1,3,1
+Jean-Philippe Mateta,Crystal Palace,6.3,1.8,100,3,0,3,1,3,0,4,1,3,1
+Jefferson Lerma Solís,Crystal Palace,4.8,2.2,100,3,0,3,1,3,0,4,1,3,1
+Jesurun Rak-Sakyi,Crystal Palace,4.9,0.0,0,3,0,3,1,3,0,4,1,3,1
+Joél Drakes-Thomas,Crystal Palace,4.3,0.0,100,3,0,3,1,3,0,4,1,3,1
+Jørgen Strand Larsen,Crystal Palace,5.9,4.5,100,3,0,3,1,3,0,4,1,3,1
+Justin Devenny,Crystal Palace,5.0,0.0,0,3,0,3,1,3,0,4,1,3,1
+Matheus França de Oliveira,Crystal Palace,4.9,0.0,0,3,0,3,1,3,0,4,1,3,1
+Oscar Mingueza,Crystal Palace,4.2,0.5,100,3,0,3,1,3,0,4,1,3,1
+Quinten Timber,Crystal Palace,4.9,2.0,100,3,0,3,1,3,0,4,1,3,1
+Remi Matthews,Crystal Palace,4.0,0.0,100,3,0,3,1,3,0,4,1,3,1
+Rio Cardines,Crystal Palace,4.5,0.0,0,3,0,3,1,3,0,4,1,3,1
+Romain Esse,Crystal Palace,5.0,0.0,0,3,0,3,1,3,0,4,1,3,1
+Takehiro Tomiyasu,Crystal Palace,4.3,0.0,50,3,0,3,1,3,0,4,1,3,1
+Tyrick Mitchell,Crystal Palace,4.3,1.0,75,3,0,3,1,3,0,4,1,3,1
+Walter Benítez,Crystal Palace,4.5,0.0,100,3,0,3,1,3,0,4,1,3,1
+Will Hughes,Crystal Palace,4.2,0.2,100,3,0,3,1,3,0,4,1,3,1
+Yéremy Pino Santos,Crystal Palace,5.5,4.0,100,3,0,3,1,3,0,4,1,3,1
+Zavier Gozo,Crystal Palace,4.8,0.2,100,3,0,3,1,3,0,4,1,3,1
+Adam Aznou,Everton,4.0,0.0,0,2,1,4,0,2,0,2,1,4,1
+Ainsley Maitland-Niles,Everton,4.4,0.5,100,2,1,4,0,2,0,2,1,4,1
+Braiden Graham,Everton,4.4,0.0,100,2,1,4,0,2,0,2,1,4,1
+Brennan Johnson,Everton,5.8,0.8,100,2,1,4,0,2,0,2,1,4,1
+Carlos Alcaraz Durán,Everton,4.8,0.8,100,2,1,4,0,2,0,2,1,4,1
+Christian Nørgaard,Everton,4.8,0.2,0,2,1,4,0,2,0,2,1,4,1
+George Pickford,Everton,4.0,0.0,100,2,1,4,0,2,0,2,1,4,1
+Harrison Armstrong,Everton,5.0,1.5,100,2,1,4,0,2,0,2,1,4,1
+Hayden Hackney,Everton,5.3,2.0,100,2,1,4,0,2,0,2,1,4,1
+Jack Grealish,Everton,6.5,1.5,100,2,1,4,0,2,0,2,1,4,1
+Jake O'Brien,Everton,4.8,4.2,100,2,1,4,0,2,0,2,1,4,1
+James Garner,Everton,6.0,2.8,100,2,1,4,0,2,0,2,1,4,1
+James Tarkowski,Everton,6.1,-0.5,0,2,1,4,0,2,0,2,1,4,1
+Jarrad Branthwaite,Everton,5.5,3.0,100,2,1,4,0,2,0,2,1,4,1
+Jordan Pickford,Everton,5.5,1.8,100,2,1,4,0,2,0,2,1,4,1
+Kiernan Dewsbury-Hall,Everton,6.7,4.5,100,2,1,4,0,2,0,2,1,4,1
+Mark Travers,Everton,5.0,0.0,100,2,1,4,0,2,0,2,1,4,1
+Merlin Röhl,Everton,4.9,1.8,100,2,1,4,0,2,0,2,1,4,1
+Michael Keane,Everton,4.7,1.2,100,2,1,4,0,2,0,2,1,4,1
+Nathan Patterson,Everton,4.5,0.0,0,2,1,4,0,2,0,2,1,4,1
+Norberto Bercique Gomes Betuncal,Everton,5.4,0.0,0,2,1,4,0,2,0,2,1,4,1
+Thierno Barry,Everton,5.7,6.2,100,2,1,4,0,2,0,2,1,4,1
+Tom King,Everton,4.4,0.0,100,2,1,4,0,2,0,2,1,4,1
+Tyler Dibling,Everton,5.3,1.0,100,2,1,4,0,2,0,2,1,4,1
+Tyrique George,Everton,5.5,1.2,100,2,1,4,0,2,0,2,1,4,1
+Vitalii Mykolenko,Everton,4.5,3.2,100,2,1,4,0,2,0,2,1,4,1
+Alex Iwobi,Fulham,5.4,1.8,100,3,0,3,1,3,0,4,1,4,1
+Alfie McNally,Fulham,4.0,0.0,0,3,0,3,1,3,0,4,1,4,1
+Antonee Robinson,Fulham,4.4,2.8,100,3,0,3,1,3,0,4,1,4,1
+Benjamin Lecomte,Fulham,4.0,0.0,0,3,0,3,1,3,0,4,1,4,1
+Bernd Leno,Fulham,4.5,2.0,100,3,0,3,1,3,0,4,1,4,1
+Calvin Bassey,Fulham,4.5,2.0,100,3,0,3,1,3,0,4,1,4,1
+César Palacios,Fulham,5.2,1.8,100,3,0,3,1,3,0,4,1,4,1
+David Affengruber,Fulham,4.5,2.0,100,3,0,3,1,3,0,4,1,4,1
+Dino Kaiser,Fulham,4.0,0.0,100,3,0,3,1,3,0,4,1,4,1
+Emile Smith Rowe,Fulham,5.2,0.0,0,3,0,3,1,3,0,4,1,4,1
+Gonzalo García,Fulham,5.7,1.2,100,3,0,3,1,3,0,4,1,4,1
+Harrison Reed,Fulham,4.3,0.0,100,3,0,3,1,3,0,4,1,4,1
+Hugo Larsson,Fulham,5.0,0.8,100,3,0,3,1,3,0,4,1,4,1
+Joachim Andersen,Fulham,5.0,0.0,0,3,0,3,1,3,0,4,1,4,1
+Jonah Kusi-Asare,Fulham,4.3,0.0,100,3,0,3,1,3,0,4,1,4,1
+Jorge Cuenca Barreno,Fulham,4.4,0.0,100,3,0,3,1,3,0,4,1,4,1
+Josh King,Fulham,5.3,3.2,100,3,0,3,1,3,0,4,1,4,1
+Kenny Tete,Fulham,4.4,3.0,100,3,0,3,1,3,0,4,1,4,1
+Kevin Santos Lopes de Macedo,Fulham,5.1,0.0,100,3,0,3,1,3,0,4,1,4,1
+Luc De Fougerolles,Fulham,4.0,0.0,0,3,0,3,1,3,0,4,1,4,1
+Macaulay Zepa,Fulham,4.4,0.0,100,3,0,3,1,3,0,4,1,4,1
+Manuel Ángel Morán Ibáñez,Fulham,5.0,0.0,100,3,0,3,1,3,0,4,1,4,1
+Oscar Bobb,Fulham,5.5,2.2,0,3,0,3,1,3,0,4,1,4,1
+Rodrigo Muniz Carvalho,Fulham,5.3,7.5,100,3,0,3,1,3,0,4,1,4,1
+Ryan Sessegnon,Fulham,4.3,1.2,100,3,0,3,1,3,0,4,1,4,1
+Sander Berge,Fulham,4.8,3.0,100,3,0,3,1,3,0,4,1,4,1
+Shea Charles,Fulham,4.9,2.8,100,3,0,3,1,3,0,4,1,4,1
+Timothy Castagne,Fulham,4.5,2.0,100,3,0,3,1,3,0,4,1,4,1
+Tom Cairney,Fulham,4.9,0.8,100,3,0,3,1,3,0,4,1,4,1
+Abdülkadir Ömür,Hull City,4.8,0.0,100,4,0,3,1,5,0,4,1,3,1
+Abu Kamara,Hull City,5.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Brooke Norton-Cuffy,Hull City,3.9,0.5,75,4,0,3,1,5,0,4,1,3,1
+Cathal McCarthy,Hull City,4.0,0.0,100,4,0,3,1,5,0,4,1,3,1
+Charlie Hughes,Hull City,3.9,0.0,50,4,0,3,1,5,0,4,1,3,1
+Christos Mouzakitis,Hull City,5.0,0.5,100,4,0,3,1,5,0,4,1,3,1
+Cody Drameh,Hull City,4.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Darko Gyabi,Hull City,4.4,0.0,75,4,0,3,1,5,0,4,1,3,1
+David Akintola,Hull City,5.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Dillon Phillips,Hull City,3.9,0.0,100,4,0,3,1,5,0,4,1,3,1
+Eliot Matazo,Hull City,4.5,0.0,0,4,0,3,1,5,0,4,1,3,1
+Elliot Stroud,Hull City,4.9,2.2,25,4,0,3,1,5,0,4,1,3,1
+Enis Destan,Hull City,4.5,0.0,0,4,0,3,1,5,0,4,1,3,1
+Harvey Cartwright,Hull City,4.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Hidemasa Morita,Hull City,4.9,0.0,0,4,0,3,1,5,0,4,1,3,1
+Ilyas Ansah,Hull City,4.9,0.2,100,4,0,3,1,5,0,4,1,3,1
+Jack Butland,Hull City,4.4,0.0,100,4,0,3,1,5,0,4,1,3,1
+Jens Hjertø-Dahl,Hull City,4.7,0.2,100,4,0,3,1,5,0,4,1,3,1
+Joe Gelhardt,Hull City,5.0,0.2,0,4,0,3,1,5,0,4,1,3,1
+John Egan,Hull City,4.0,0.5,100,4,0,3,1,5,0,4,1,3,1
+Kieran Dowell,Hull City,4.3,0.0,100,4,0,3,1,5,0,4,1,3,1
+Konstantinos Tzolakis,Hull City,4.7,5.0,100,4,0,3,1,5,0,4,1,3,1
+Lewie Coyle,Hull City,4.0,3.2,100,4,0,3,1,5,0,4,1,3,1
+Liam Millar,Hull City,5.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Lucas Gourna-Douath,Hull City,4.9,2.0,100,4,0,3,1,5,0,4,1,3,1
+Lucas Herrington,Hull City,3.9,1.2,100,4,0,3,1,5,0,4,1,3,1
+Mason Burstow,Hull City,4.5,0.0,0,4,0,3,1,5,0,4,1,3,1
+Matt Crooks,Hull City,4.3,1.2,100,4,0,3,1,5,0,4,1,3,1
+Matt Targett,Hull City,3.9,0.0,0,4,0,3,1,5,0,4,1,3,1
+Matty Jacob,Hull City,4.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Mohamed Belloumi,Hull City,5.2,3.0,100,4,0,3,1,5,0,4,1,3,1
+Mohamed-Ali Cho,Hull City,5.0,1.0,100,4,0,3,1,5,0,4,1,3,1
+Nobel Mendy,Hull City,4.1,3.5,100,4,0,3,1,5,0,4,1,3,1
+Oli McBurnie,Hull City,5.6,8.2,0,4,0,3,1,5,0,4,1,3,1
+Óscar Zambrano,Hull City,4.4,0.0,100,4,0,3,1,5,0,4,1,3,1
+Paddy McNair,Hull City,3.9,0.0,100,4,0,3,1,5,0,4,1,3,1
+Regan Slater,Hull City,4.5,5.0,100,4,0,3,1,5,0,4,1,3,1
+Robinio Vaz,Hull City,5.0,0.0,100,4,0,3,1,5,0,4,1,3,1
+Ryan Giles,Hull City,4.0,0.8,75,4,0,3,1,5,0,4,1,3,1
+Semi Ajayi,Hull City,4.2,4.8,100,4,0,3,1,5,0,4,1,3,1
+Sorba Thomas,Hull City,5.5,2.5,100,4,0,3,1,5,0,4,1,3,1
+Thimothée Lo-Tutala,Hull City,4.0,0.0,0,4,0,3,1,5,0,4,1,3,1
+Tim Iroegbunam,Hull City,5.0,0.8,0,4,0,3,1,5,0,4,1,3,1
+Abdoul Ouattara,Ipswich Town,4.0,2.2,100,3,0,3,1,4,0,3,1,4,1
+Abdul Fatawu,Ipswich Town,5.4,1.2,100,3,0,3,1,4,0,3,1,4,1
+Alex Palmer,Ipswich Town,3.9,0.0,100,3,0,3,1,4,0,3,1,4,1
+Ali Al-Hamadi,Ipswich Town,5.0,0.0,0,3,0,3,1,4,0,3,1,4,1
+Anis Mehmeti,Ipswich Town,4.7,0.0,100,3,0,3,1,4,0,3,1,4,1
+Azor Matusiwa,Ipswich Town,4.9,0.2,100,3,0,3,1,4,0,3,1,4,1
+Ben Johnson,Ipswich Town,4.0,0.0,0,3,0,3,1,4,0,3,1,4,1
+Cameron Humphreys,Ipswich Town,4.5,0.0,0,3,0,3,1,4,0,3,1,4,1
+Cédric Kipré,Ipswich Town,3.8,0.0,100,3,0,3,1,4,0,3,1,4,1
+Chiedozie Ogbene,Ipswich Town,4.9,0.0,0,3,0,3,1,4,0,3,1,4,1
+Christian Walton,Ipswich Town,4.4,2.8,100,3,0,3,1,4,0,3,1,4,1
+Chuba Akpom,Ipswich Town,5.0,0.5,100,3,0,3,1,4,0,3,1,4,1
+Daizen Maeda,Ipswich Town,5.2,0.8,100,3,0,3,1,4,0,3,1,4,1
+Dara O'Shea,Ipswich Town,3.9,2.5,100,3,0,3,1,4,0,3,1,4,1
+Darnell Furlong,Ipswich Town,3.9,0.2,50,3,0,3,1,4,0,3,1,4,1
+David Button,Ipswich Town,3.9,0.0,100,3,0,3,1,4,0,3,1,4,1
+Emersonn Correia da Silva,Ipswich Town,5.4,2.2,100,3,0,3,1,4,0,3,1,4,1
+Exequiel Palacios,Ipswich Town,5.0,2.8,0,3,0,3,1,4,0,3,1,4,1
+Florentino Ibrain Morris Luís,Ipswich Town,4.8,1.2,100,3,0,3,1,4,0,3,1,4,1
+George Hirst,Ipswich Town,5.0,0.0,0,3,0,3,1,4,0,3,1,4,1
+Issa Diop,Ipswich Town,3.8,1.2,100,3,0,3,1,4,0,3,1,4,1
+Jack Clarke,Ipswich Town,5.2,2.8,100,3,0,3,1,4,0,3,1,4,1
+Jack Taylor,Ipswich Town,4.4,0.0,100,3,0,3,1,4,0,3,1,4,1
+Jacob Greaves,Ipswich Town,3.8,0.2,100,3,0,3,1,4,0,3,1,4,1
+Jaden Philogene,Ipswich Town,5.4,0.8,100,3,0,3,1,4,0,3,1,4,1
+Julio Enciso,Ipswich Town,5.5,2.8,100,3,0,3,1,4,0,3,1,4,1
+Kasey McAteer,Ipswich Town,4.3,0.0,100,3,0,3,1,4,0,3,1,4,1
+Kayne van Oevelen,Ipswich Town,4.5,0.0,0,3,0,3,1,4,0,3,1,4,1
+Kjell Scherpen,Ipswich Town,4.4,0.0,100,3,0,3,1,4,0,3,1,4,1
+Leif Davis,Ipswich Town,4.0,2.5,100,3,0,3,1,4,0,3,1,4,1
+Marcelino Núñez,Ipswich Town,4.7,0.0,100,3,0,3,1,4,0,3,1,4,1
+Sam Szmodics,Ipswich Town,5.0,0.0,0,3,0,3,1,4,0,3,1,4,1
+Saša Lukić,Ipswich Town,4.9,2.2,100,3,0,3,1,4,0,3,1,4,1
+Sindre Walle Egeli,Ipswich Town,4.3,0.0,100,3,0,3,1,4,0,3,1,4,1
+Wes Burns,Ipswich Town,5.0,0.0,0,3,0,3,1,4,0,3,1,4,1
+Zian Flemming,Ipswich Town,5.5,1.0,100,3,0,3,1,4,0,3,1,4,1
+Alex Cairns,Leeds,4.0,0.0,100,2,1,4,0,2,1,3,0,2,0
+Alfie Cresswell,Leeds,4.5,0.0,100,2,1,4,0,2,1,3,0,2,0
+Anton Stach,Leeds,6.0,0.8,100,2,1,4,0,2,1,3,0,2,0
+Brenden Aaronson,Leeds,5.2,2.2,100,2,1,4,0,2,1,3,0,2,0
+Daniel James,Leeds,4.9,0.2,0,2,1,4,0,2,1,3,0,2,0
+Dominic Calvert-Lewin,Leeds,6.1,5.0,100,2,1,4,0,2,1,3,0,2,0
+Ethan Ampadu,Leeds,5.3,5.0,100,2,1,4,0,2,1,3,0,2,0
+Gabriel Gudmundsson,Leeds,4.5,3.2,50,2,1,4,0,2,1,3,0,2,0
+Harry Wilson,Leeds,6.1,1.8,100,2,1,4,0,2,1,3,0,2,0
+Ilia Gruev,Leeds,5.0,0.2,100,2,1,4,0,2,1,3,0,2,0
+Jack Harrison,Leeds,5.0,0.0,0,2,1,4,0,2,1,3,0,2,0
+Jaka Bijol,Leeds,4.9,0.0,100,2,1,4,0,2,1,3,0,2,0
+James Justin,Leeds,4.6,4.8,100,2,1,4,0,2,1,3,0,2,0
+James Trafford,Leeds,5.1,5.0,100,2,1,4,0,2,1,3,0,2,0
+Jayden Bogle,Leeds,4.9,4.0,100,2,1,4,0,2,1,3,0,2,0
+Jayden Lienou,Leeds,4.0,0.0,100,2,1,4,0,2,1,3,0,2,0
+Jean-Mattéo Bahoya,Leeds,4.8,0.0,100,2,1,4,0,2,1,3,0,2,0
+Joe Rodon,Leeds,4.2,0.8,100,2,1,4,0,2,1,3,0,2,0
+Joël Piroe,Leeds,5.0,0.0,0,2,1,4,0,2,1,3,0,2,0
+Lucas Estella Perri,Leeds,4.5,0.0,0,2,1,4,0,2,1,3,0,2,0
+Lukas Nmecha,Leeds,5.2,1.0,100,2,1,4,0,2,1,3,0,2,0
+Mateo Joseph Fernández-Regatillo,Leeds,4.4,0.0,0,2,1,4,0,2,1,3,0,2,0
+Melvin Bard,Leeds,4.5,1.5,100,2,1,4,0,2,1,3,0,2,0
+Michael Zetterer,Leeds,4.0,0.0,100,2,1,4,0,2,1,3,0,2,0
+Nico Elvedi,Leeds,4.5,5.2,100,2,1,4,0,2,1,3,0,2,0
+Noah Okafor,Leeds,5.8,6.2,100,2,1,4,0,2,1,3,0,2,0
+Sean Longstaff,Leeds,4.8,5.8,100,2,1,4,0,2,1,3,0,2,0
+Sebastiaan Bornauw,Leeds,4.5,0.0,0,2,1,4,0,2,1,3,0,2,0
+Tanaka Ao,Leeds,4.9,2.8,100,2,1,4,0,2,1,3,0,2,0
+Tarik Muharemović,Leeds,5.3,5.2,100,2,1,4,0,2,1,3,0,2,0
+Wilfried Gnonto,Leeds,5.0,0.0,0,2,1,4,0,2,1,3,0,2,0
+Alexander Isak,Liverpool,9.5,4.2,100,4,0,3,1,3,1,2,0,3,0
+Alexis Mac Allister,Liverpool,5.4,4.5,100,4,0,3,1,3,1,2,0,3,0
+Alisson Becker,Liverpool,5.5,4.0,100,4,0,3,1,3,1,2,0,3,0
+Armin Pecsi,Liverpool,4.0,0.0,0,4,0,3,1,3,1,2,0,3,0
+Bradley Barcola,Liverpool,8.1,4.8,100,4,0,3,1,3,1,2,0,3,0
+Calvin Ramsay,Liverpool,4.0,0.0,0,4,0,3,1,3,1,2,0,3,0
+Cody Gakpo,Liverpool,7.1,0.8,0,4,0,3,1,3,1,2,0,3,0
+Conor Bradley,Liverpool,4.9,0.0,0,4,0,3,1,3,1,2,0,3,0
+Curtis Jones,Liverpool,5.5,0.0,0,4,0,3,1,3,1,2,0,3,0
+Dominik Szoboszlai,Liverpool,6.8,7.0,100,4,0,3,1,3,1,2,0,3,0
+Endo Wataru,Liverpool,4.8,0.0,100,4,0,3,1,3,1,2,0,3,0
+Federico Chiesa,Liverpool,5.3,0.0,100,4,0,3,1,3,1,2,0,3,0
+Florian Wirtz,Liverpool,7.8,11.0,100,4,0,3,1,3,1,2,0,3,0
+Freddie Woodman,Liverpool,3.9,0.0,100,4,0,3,1,3,1,2,0,3,0
+Giorgi Mamardashvili,Liverpool,4.8,0.0,100,4,0,3,1,3,1,2,0,3,0
+Giovanni Leoni,Liverpool,3.9,0.0,0,4,0,3,1,3,1,2,0,3,0
+Harvey Davies,Liverpool,4.0,0.0,100,4,0,3,1,3,1,2,0,3,0
+Harvey Elliott,Liverpool,5.4,0.0,0,4,0,3,1,3,1,2,0,3,0
+Hugo Ekitiké,Liverpool,7.4,0.0,0,4,0,3,1,3,1,2,0,3,0
+James McConnell,Liverpool,4.3,0.0,100,4,0,3,1,3,1,2,0,3,0
+Jayden Danns,Liverpool,4.5,0.0,100,4,0,3,1,3,1,2,0,3,0
+Jeremie Frimpong,Liverpool,5.1,0.5,100,4,0,3,1,3,1,2,0,3,0
+Jeremy Jacquet,Liverpool,5.2,4.5,100,4,0,3,1,3,1,2,0,3,0
+Joe Gomez,Liverpool,4.9,0.5,100,4,0,3,1,3,1,2,0,3,0
+Kostas Tsimikas,Liverpool,4.8,0.5,100,4,0,3,1,3,1,2,0,3,0
+Lewis Koumas,Liverpool,5.0,1.0,100,4,0,3,1,3,1,2,0,3,0
+Milos Kerkez,Liverpool,5.2,3.0,100,4,0,3,1,3,1,2,0,3,0
+Rio Ngumoha,Liverpool,5.7,4.2,100,4,0,3,1,3,1,2,0,3,0
+Ronald Araujo,Liverpool,5.5,4.0,100,4,0,3,1,3,1,2,0,3,0
+Ryan Gravenberch,Liverpool,5.8,0.0,0,4,0,3,1,3,1,2,0,3,0
+Stefan Bajčetić Maquieira,Liverpool,5.0,0.0,0,4,0,3,1,3,1,2,0,3,0
+Trey Nyoni,Liverpool,4.8,0.8,100,4,0,3,1,3,1,2,0,3,0
+Victor Munoz,Liverpool,6.4,3.0,100,4,0,3,1,3,1,2,0,3,0
+Virgil van Dijk,Liverpool,6.5,4.0,100,4,0,3,1,3,1,2,0,3,0
+Vitezslav Jaros,Liverpool,4.0,0.0,0,4,0,3,1,3,1,2,0,3,0
+Wellity Lucky,Liverpool,3.9,0.0,100,4,0,3,1,3,1,2,0,3,0
+Abdukodir Khusanov,Man City,5.3,3.5,100,4,0,4,1,2,1,3,0,3,0
+Allan Andrade Elias,Man City,6.0,0.5,100,4,0,4,1,2,1,3,0,3,0
+Antoine Semenyo,Man City,8.1,0.2,100,4,0,4,1,2,1,3,0,3,0
+Ayyoub Bouaddi,Man City,5.5,2.8,100,4,0,4,1,2,1,3,0,3,0
+Claudio Echeverri,Man City,4.9,0.0,0,4,0,4,1,2,1,3,0,3,0
+Divine Mukasa,Man City,4.5,0.0,0,4,0,4,1,2,1,3,0,3,0
+Elliot Anderson,Man City,6.2,4.2,100,4,0,4,1,2,1,3,0,3,0
+Enzo Fernández,Man City,6.8,5.0,100,4,0,4,1,2,1,3,0,3,0
+Erling Haaland,Man City,15.7,5.2,100,4,0,4,1,2,1,3,0,3,0
+Floyd Samba,Man City,4.4,0.0,100,4,0,4,1,2,1,3,0,3,0
+Gerónimo Rulli,Man City,4.9,0.0,100,4,0,4,1,2,1,3,0,3,0
+Gianluigi Donnarumma,Man City,5.4,2.5,100,4,0,4,1,2,1,3,0,3,0
+Iliman Ndiaye,Man City,5.7,2.8,100,4,0,4,1,2,1,3,0,3,0
+Jérémy Doku,Man City,7.5,3.0,100,4,0,4,1,2,1,3,0,3,0
+Jeremy Monga,Man City,4.9,0.0,0,4,0,4,1,2,1,3,0,3,0
+Joško Gvardiol,Man City,5.5,3.2,100,4,0,4,1,2,1,3,0,3,0
+Kaden Braithwaite,Man City,3.9,0.0,100,4,0,4,1,2,1,3,0,3,0
+Kalvin Phillips,Man City,5.0,0.0,0,4,0,4,1,2,1,3,0,3,0
+Marc Guéhi,Man City,5.9,3.2,100,4,0,4,1,2,1,3,0,3,0
+Marcus Bettinelli,Man City,4.4,0.0,100,4,0,4,1,2,1,3,0,3,0
+Mateo Kovačić,Man City,5.3,0.5,100,4,0,4,1,2,1,3,0,3,0
+Matheus Nunes,Man City,5.9,2.8,100,4,0,4,1,2,1,3,0,3,0
+Max Alleyne,Man City,5.0,0.0,0,4,0,4,1,2,1,3,0,3,0
+Nico O'Reilly,Man City,6.2,1.2,100,4,0,4,1,2,1,3,0,3,0
+Phil Foden,Man City,6.8,1.0,100,4,0,4,1,2,1,3,0,3,0
+Rayan Aït-Nouri,Man City,5.1,0.0,100,4,0,4,1,2,1,3,0,3,0
+Rayan Cherki,Man City,7.6,2.5,100,4,0,4,1,2,1,3,0,3,0
+Rico Lewis,Man City,4.3,0.0,100,4,0,4,1,2,1,3,0,3,0
+Rodrigo 'Rodri' Hernandez Cascante,Man City,6.5,0.0,0,4,0,4,1,2,1,3,0,3,0
+Rúben dos Santos Gato Alves Dias,Man City,5.5,0.8,100,4,0,4,1,2,1,3,0,3,0
+Ryan McAidoo,Man City,4.3,0.0,100,4,0,4,1,2,1,3,0,3,0
+Tijjani Reijnders,Man City,6.0,0.0,0,4,0,4,1,2,1,3,0,3,0
+Vitor de Oliveira Nunes dos Reis,Man City,4.4,0.0,100,4,0,4,1,2,1,3,0,3,0
+Altay Bayındır,Man Utd,4.5,0.0,0,2,1,2,0,5,0,3,1,2,1
+Amad Diallo,Man Utd,5.7,1.2,100,2,1,2,0,5,0,3,1,2,1
+Andrey Nascimento dos Santos,Man Utd,4.6,0.2,100,2,1,2,0,5,0,3,1,2,1
+Ayden Heaven,Man Utd,4.2,0.0,100,2,1,2,0,5,0,3,1,2,1
+Bendito Mantato,Man Utd,4.4,0.0,100,2,1,2,0,5,0,3,1,2,1
+Benjamin Sesko,Man Utd,6.8,0.0,0,2,1,2,0,5,0,3,1,2,1
+Bruno Borges Fernandes,Man Utd,11.6,4.2,100,2,1,2,0,5,0,3,1,2,1
+Bryan Mbeumo,Man Utd,7.7,2.0,100,2,1,2,0,5,0,3,1,2,1
+Carlos Baleba,Man Utd,4.9,0.0,0,2,1,2,0,5,0,3,1,2,1
+Chido Obi,Man Utd,4.5,0.0,0,2,1,2,0,5,0,3,1,2,1
+Diogo Dalot Teixeira,Man Utd,4.7,0.2,100,2,1,2,0,5,0,3,1,2,1
+Harry Amass,Man Utd,3.9,0.0,100,2,1,2,0,5,0,3,1,2,1
+Harry Maguire,Man Utd,4.5,0.5,100,2,1,2,0,5,0,3,1,2,1
+Jack Fletcher,Man Utd,4.8,0.0,100,2,1,2,0,5,0,3,1,2,1
+Joshua Zirkzee,Man Utd,5.3,2.8,100,2,1,2,0,5,0,3,1,2,1
+Karl Darlow,Man Utd,4.4,0.0,100,2,1,2,0,5,0,3,1,2,1
+Kobbie Mainoo,Man Utd,5.5,3.8,100,2,1,2,0,5,0,3,1,2,1
+Leny Yoro,Man Utd,4.8,0.0,100,2,1,2,0,5,0,3,1,2,1
+Lisandro Martínez,Man Utd,4.8,0.2,100,2,1,2,0,5,0,3,1,2,1
+Luke Shaw,Man Utd,4.2,1.8,100,2,1,2,0,5,0,3,1,2,1
+Manuel Ugarte Ribeiro,Man Utd,5.0,0.0,0,2,1,2,0,5,0,3,1,2,1
+Marcus Rashford,Man Utd,6.8,0.0,0,2,1,2,0,5,0,3,1,2,1
+Mason Mount,Man Utd,5.4,0.8,100,2,1,2,0,5,0,3,1,2,1
+Matheus Santos Carneiro da Cunha,Man Utd,7.7,2.0,100,2,1,2,0,5,0,3,1,2,1
+Matthijs de Ligt,Man Utd,4.9,1.2,100,2,1,2,0,5,0,3,1,2,1
+Noussair Mazraoui,Man Utd,4.3,0.8,75,2,1,2,0,5,0,3,1,2,1
+Patrick Dorgu,Man Utd,5.7,4.0,100,2,1,2,0,5,0,3,1,2,1
+Senne Lammens,Man Utd,4.7,1.0,100,2,1,2,0,5,0,3,1,2,1
+Shea Lacey,Man Utd,4.9,0.5,100,2,1,2,0,5,0,3,1,2,1
+Toby Collyer,Man Utd,5.0,0.0,0,2,1,2,0,5,0,3,1,2,1
+Tom Heaton,Man Utd,4.0,0.0,100,2,1,2,0,5,0,3,1,2,1
+Tyler Fletcher,Man Utd,4.3,0.0,100,2,1,2,0,5,0,3,1,2,1
+Tyler Fredricson,Man Utd,4.0,0.0,0,2,1,2,0,5,0,3,1,2,1
+Youri Tielemans,Man Utd,5.6,4.0,100,2,1,2,0,5,0,3,1,2,1
+Aladji Bamba,Newcastle,4.7,0.5,100,2,1,2,0,4,0,4,1,3,1
+Alex Murphy,Newcastle,4.0,0.0,0,2,1,2,0,4,0,4,1,3,1
+Amar Dedic,Newcastle,4.3,1.5,100,2,1,2,0,4,0,4,1,3,1
+Anthony Elanga,Newcastle,6.0,2.8,100,2,1,2,0,4,0,4,1,3,1
+Bazoumana Touré,Newcastle,5.6,0.0,100,2,1,2,0,4,0,4,1,3,1
+Dan Burn,Newcastle,4.8,4.0,100,2,1,2,0,4,0,4,1,3,1
+Ewen Jaouen,Newcastle,4.4,0.0,0,2,1,2,0,4,0,4,1,3,1
+Fabian Schär,Newcastle,4.9,0.0,100,2,1,2,0,4,0,4,1,3,1
+Harvey Barnes,Newcastle,6.2,8.2,100,2,1,2,0,4,0,4,1,3,1
+Jacob Murphy,Newcastle,5.9,3.2,100,2,1,2,0,4,0,4,1,3,1
+Jacob Ramsey,Newcastle,4.8,1.8,100,2,1,2,0,4,0,4,1,3,1
+Joe Willock,Newcastle,5.0,3.8,100,2,1,2,0,4,0,4,1,3,1
+Joelinton Cássio Apolinário de Lira,Newcastle,5.4,0.0,0,2,1,2,0,4,0,4,1,3,1
+Kyran Thompson,Newcastle,4.5,0.0,100,2,1,2,0,4,0,4,1,3,1
+Leo Shahar,Newcastle,4.0,0.0,0,2,1,2,0,4,0,4,1,3,1
+Lewis Hall,Newcastle,5.1,4.5,100,2,1,2,0,4,0,4,1,3,1
+Lewis Miley,Newcastle,5.5,2.2,100,2,1,2,0,4,0,4,1,3,1
+Lukás Hornícek,Newcastle,5.0,4.2,100,2,1,2,0,4,0,4,1,3,1
+Malick Thiaw,Newcastle,4.9,5.5,100,2,1,2,0,4,0,4,1,3,1
+Mark Gillespie,Newcastle,4.4,0.0,100,2,1,2,0,4,0,4,1,3,1
+Mason Miley,Newcastle,4.5,0.0,100,2,1,2,0,4,0,4,1,3,1
+Matias Fernandez-Pardo,Newcastle,5.8,0.2,0,2,1,2,0,4,0,4,1,3,1
+Michael Mills,Newcastle,4.5,0.0,100,2,1,2,0,4,0,4,1,3,1
+Miodrag Pivas,Newcastle,4.0,0.0,100,2,1,2,0,4,0,4,1,3,1
+Nick Pope,Newcastle,4.8,0.0,100,2,1,2,0,4,0,4,1,3,1
+Nick Woltemade,Newcastle,5.9,0.0,0,2,1,2,0,4,0,4,1,3,1
+Nico González Iglesias,Newcastle,5.5,1.0,100,2,1,2,0,4,0,4,1,3,1
+Sean Neave,Newcastle,4.5,0.0,0,2,1,2,0,4,0,4,1,3,1
+Sean Steur,Newcastle,4.7,1.0,75,2,1,2,0,4,0,4,1,3,1
+Sven Botman,Newcastle,5.0,0.2,100,2,1,2,0,4,0,4,1,3,1
+Tino Livramento,Newcastle,4.8,2.2,100,2,1,2,0,4,0,4,1,3,1
+Vakhtang Salia,Newcastle,4.5,0.0,100,2,1,2,0,4,0,4,1,3,1
+William Osula,Newcastle,5.8,2.5,100,2,1,2,0,4,0,4,1,3,1
+Yoane Wissa,Newcastle,5.8,1.0,100,2,1,2,0,4,0,4,1,3,1
+Arnaud Kalimuendo,Nott'm Forest,5.3,0.2,100,4,1,3,0,3,1,3,0,3,0
+Callum Hudson-Odoi,Nott'm Forest,5.7,0.0,100,4,1,3,0,3,1,3,0,3,0
+Chris Wood,Nott'm Forest,5.6,0.8,100,4,1,3,0,3,1,3,0,3,0
+Dan Ndoye,Nott'm Forest,5.4,0.5,100,4,1,3,0,3,1,3,0,3,0
+Daniel Muñoz Mejía,Nott'm Forest,5.2,2.5,100,4,1,3,0,3,1,3,0,3,0
+Dilane Bakwa,Nott'm Forest,5.5,0.0,0,4,1,3,0,3,1,3,0,3,0
+Felipe Rodrigues da Silva,Nott'm Forest,5.0,0.0,0,4,1,3,0,3,1,3,0,3,0
+Ibrahim Sangaré,Nott'm Forest,4.6,0.5,100,4,1,3,0,3,1,3,0,3,0
+Igor Jesus Maciel da Cruz,Nott'm Forest,5.6,2.2,100,4,1,3,0,3,1,3,0,3,0
+Jair Paula da Cunha Filho,Nott'm Forest,4.4,3.8,100,4,1,3,0,3,1,3,0,3,0
+James McAtee,Nott'm Forest,5.5,2.2,0,4,1,3,0,3,1,3,0,3,0
+John Victor Maciel Furtado,Nott'm Forest,4.4,0.0,100,4,1,3,0,3,1,3,0,3,0
+Liam Delap,Nott'm Forest,5.3,4.5,0,4,1,3,0,3,1,3,0,3,0
+Luca Netz,Nott'm Forest,4.4,0.2,100,4,1,3,0,3,1,3,0,3,0
+Matz Sels,Nott'm Forest,5.0,2.0,100,4,1,3,0,3,1,3,0,3,0
+Morgan Gibbs-White,Nott'm Forest,7.9,7.0,100,4,1,3,0,3,1,3,0,3,0
+Murillo Costa dos Santos,Nott'm Forest,5.5,2.8,100,4,1,3,0,3,1,3,0,3,0
+Neco Williams,Nott'm Forest,4.8,1.5,100,4,1,3,0,3,1,3,0,3,0
+Nicolás Domínguez,Nott'm Forest,4.8,0.0,0,4,1,3,0,3,1,3,0,3,0
+Nicolò Savona,Nott'm Forest,4.5,0.0,0,4,1,3,0,3,1,3,0,3,0
+Nikola Milenković,Nott'm Forest,5.4,1.0,100,4,1,3,0,3,1,3,0,3,0
+Ola Aina,Nott'm Forest,4.1,0.2,100,4,1,3,0,3,1,3,0,3,0
+Omar Richards,Nott'm Forest,3.9,0.0,100,4,1,3,0,3,1,3,0,3,0
+Omari Hutchinson,Nott'm Forest,5.4,0.0,0,4,1,3,0,3,1,3,0,3,0
+Ousmane Diomande,Nott'm Forest,5.3,1.0,100,4,1,3,0,3,1,3,0,3,0
+Ryan Yates,Nott'm Forest,4.3,3.5,100,4,1,3,0,3,1,3,0,3,0
+Steven Benda,Nott'm Forest,4.5,0.0,100,4,1,3,0,3,1,3,0,3,0
+Tyler Bindon,Nott'm Forest,4.0,0.0,0,4,1,3,0,3,1,3,0,3,0
+Xaver Schlager,Nott'm Forest,4.9,4.2,100,4,1,3,0,3,1,3,0,3,0
+Zach Abbott,Nott'm Forest,4.0,0.0,0,4,1,3,0,3,1,3,0,3,0
+Andrew Robertson,Spurs,4.3,3.8,100,4,1,2,0,4,0,3,1,4,1
+Antonín Kinský,Spurs,4.5,4.5,100,4,1,2,0,4,0,3,1,4,1
+Archie Gray,Spurs,4.9,3.0,100,4,1,2,0,4,0,3,1,4,1
+Ashley Phillips,Spurs,4.5,0.0,0,4,1,2,0,4,0,3,1,4,1
+Ben Davies,Spurs,3.9,0.0,100,4,1,2,0,4,0,3,1,4,1
+Brandon Austin,Spurs,4.0,0.0,100,4,1,2,0,4,0,3,1,4,1
+Callum Olusesi,Spurs,4.3,0.0,100,4,1,2,0,4,0,3,1,4,1
+Conor Gallagher,Spurs,5.3,1.5,100,4,1,2,0,4,0,3,1,4,1
+Cristian Romero,Spurs,5.0,0.0,0,4,1,2,0,4,0,3,1,4,1
+Dane Scarlett,Spurs,4.5,0.0,0,4,1,2,0,4,0,3,1,4,1
+Dejan Kulusevski,Spurs,6.5,0.8,100,4,1,2,0,4,0,3,1,4,1
+Destiny Udogie,Spurs,4.4,2.2,100,4,1,2,0,4,0,3,1,4,1
+Djed Spence,Spurs,4.5,0.0,0,4,1,2,0,4,0,3,1,4,1
+Dominic Solanke-Mitchell,Spurs,5.8,2.5,100,4,1,2,0,4,0,3,1,4,1
+Guglielmo Vicario,Spurs,4.5,0.0,0,4,1,2,0,4,0,3,1,4,1
+James Maddison,Spurs,6.2,4.5,100,4,1,2,0,4,0,3,1,4,1
+James Rowswell,Spurs,4.0,0.0,100,4,1,2,0,4,0,3,1,4,1
+Jan Paul van Hecke,Spurs,5.3,4.2,100,4,1,2,0,4,0,3,1,4,1
+João Victor de Souza Menezes,Spurs,4.0,0.0,0,4,1,2,0,4,0,3,1,4,1
+Jun'ai Byfield,Spurs,4.0,0.0,100,4,1,2,0,4,0,3,1,4,1
+Luca Gunter,Spurs,4.0,0.0,100,4,1,2,0,4,0,3,1,4,1
+Luca Williams-Barnett,Spurs,4.4,4.2,100,4,1,2,0,4,0,3,1,4,1
+Lucas Bergvall,Spurs,5.3,2.0,100,4,1,2,0,4,0,3,1,4,1
+Marcos Senesi Barón,Spurs,5.7,2.2,100,4,1,2,0,4,0,3,1,4,1
+Martin Dubravka,Spurs,3.9,0.0,100,4,1,2,0,4,0,3,1,4,1
+Mateus Fernandes,Spurs,5.6,3.0,100,4,1,2,0,4,0,3,1,4,1
+Mathys Tel,Spurs,5.6,0.2,0,4,1,2,0,4,0,3,1,4,1
+Micky van de Ven,Spurs,5.0,2.0,100,4,1,2,0,4,0,3,1,4,1
+Mikey Moore,Spurs,5.0,0.0,0,4,1,2,0,4,0,3,1,4,1
+Mohammed Kudus,Spurs,6.6,2.0,100,4,1,2,0,4,0,3,1,4,1
+Mykhailo Mudryk,Spurs,5.2,0.0,0,4,1,2,0,4,0,3,1,4,1
+Omar Marmoush,Spurs,7.0,2.5,100,4,1,2,0,4,0,3,1,4,1
+Pape Matar Sarr,Spurs,4.9,0.0,0,4,1,2,0,4,0,3,1,4,1
+Pedro Porro Sauceda,Spurs,5.3,4.2,100,4,1,2,0,4,0,3,1,4,1
+Richarlison de Andrade,Spurs,5.9,0.0,0,4,1,2,0,4,0,3,1,4,1
+Rodrigo Bentancur,Spurs,5.4,0.8,100,4,1,2,0,4,0,3,1,4,1
+Sandro Tonali,Spurs,5.3,2.0,100,4,1,2,0,4,0,3,1,4,1
+Sávio Moreira de Oliveira,Spurs,6.4,0.2,0,4,1,2,0,4,0,3,1,4,1
+Tosin Adarabioyo,Spurs,4.3,0.0,100,4,1,2,0,4,0,3,1,4,1
+Wilson Odobert,Spurs,5.5,0.0,0,4,1,2,0,4,0,3,1,4,1
+Xavi Simons,Spurs,5.9,0.0,0,4,1,2,0,4,0,3,1,4,1
+Alan Browne,Sunderland,4.5,0.0,100,3,0,3,1,2,1,3,0,3,0
+Anthony Patterson,Sunderland,4.0,0.0,0,3,0,3,1,2,1,3,0,3,0
+Arthur Masuaku,Sunderland,4.0,0.0,0,3,0,3,1,2,1,3,0,3,0
+Brian Brobbey,Sunderland,5.6,1.0,50,3,0,3,1,2,1,3,0,3,0
+Chemsdine Talbi,Sunderland,5.2,2.5,100,3,0,3,1,2,1,3,0,3,0
+Chris Rigg,Sunderland,4.8,1.5,100,3,0,3,1,2,1,3,0,3,0
+Daniel Ballard,Sunderland,4.7,0.0,0,3,0,3,1,2,1,3,0,3,0
+Dayann Méthalie,Sunderland,4.5,0.2,100,3,0,3,1,2,1,3,0,3,0
+Djiamgone Jocelin Ta Bi,Sunderland,4.9,0.2,100,3,0,3,1,2,1,3,0,3,0
+Enzo Le Fée,Sunderland,5.6,3.8,0,3,0,3,1,2,1,3,0,3,0
+Granit Xhaka,Sunderland,5.3,0.2,0,3,0,3,1,2,1,3,0,3,0
+Habib Diarra,Sunderland,5.3,0.0,50,3,0,3,1,2,1,3,0,3,0
+Jenson Jones,Sunderland,4.0,0.0,100,3,0,3,1,2,1,3,0,3,0
+Jenson Seelt,Sunderland,4.5,0.0,0,3,0,3,1,2,1,3,0,3,0
+Juan Angulo,Sunderland,4.4,0.0,100,3,0,3,1,2,1,3,0,3,0
+Jules Ahoka,Sunderland,4.4,3.8,100,3,0,3,1,2,1,3,0,3,0
+Kevin Danso,Sunderland,5.0,0.8,100,3,0,3,1,2,1,3,0,3,0
+Leo Fuhr Hjelde,Sunderland,4.0,0.0,0,3,0,3,1,2,1,3,0,3,0
+Luke O'Nien,Sunderland,3.9,4.2,100,3,0,3,1,2,1,3,0,3,0
+Malick Fofana,Sunderland,5.3,0.2,100,3,0,3,1,2,1,3,0,3,0
+Melker Ellborg,Sunderland,4.4,0.0,100,3,0,3,1,2,1,3,0,3,0
+Nilson Angulo,Sunderland,4.9,0.5,100,3,0,3,1,2,1,3,0,3,0
+Noah Sadiki,Sunderland,4.8,3.2,100,3,0,3,1,2,1,3,0,3,0
+Nordi Mukiele,Sunderland,5.3,5.5,75,3,0,3,1,2,1,3,0,3,0
+Omar Alderete,Sunderland,4.8,0.0,75,3,0,3,1,2,1,3,0,3,0
+Reinildo Mandava,Sunderland,4.4,4.0,100,3,0,3,1,2,1,3,0,3,0
+Robin Roefs,Sunderland,4.8,5.8,100,3,0,3,1,2,1,3,0,3,0
+Romaine Mundle,Sunderland,4.8,0.0,0,3,0,3,1,2,1,3,0,3,0
+Simon Adingra,Sunderland,4.9,0.0,0,3,0,3,1,2,1,3,0,3,0
+Thomas Meunier,Sunderland,4.4,2.0,0,3,0,3,1,2,1,3,0,3,0
+Tom Proctor,Sunderland,4.5,0.0,100,3,0,3,1,2,1,3,0,3,0
+Trai Hume,Sunderland,4.1,3.8,100,3,0,3,1,2,1,3,0,3,0
+Tymur Tutierov,Sunderland,4.7,0.0,100,3,0,3,1,2,1,3,0,3,0
+Wilson Isidor,Sunderland,5.3,3.2,100,3,0,3,1,2,1,3,0,3,0

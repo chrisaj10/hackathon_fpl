@@ -1,0 +1,32 @@
+[project]
+name = "fpl-bot"
+version = "0.1.0"
+description = "Chronological expected-points forecasting for Fantasy Premier League"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "joblib>=1.6.0",
+    "matplotlib>=3.10.0",
+    "openpyxl>=3.1.5",
+    "ortools>=9.14.6206",
+    "pandas>=3.0.5",
+    "scikit-learn>=1.9.0",
+    "shap>=0.51.0",
+]
+
+[project.scripts]
+fpl-bot = "fpl_bot:main"
+
+[[tool.uv.index]]
+url = "https://pypi.org/simple"
+default = true
+
+[build-system]
+requires = ["uv_build>=0.10.0,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.6",
+]

@@ -1,0 +1,16 @@
+{
+  "mae": 1.3594523594743468,
+  "rmse": 2.296913574970495,
+  "spearman": 0.6040057464268197,
+  "baseline_mae": 1.3284772382397572,
+  "played_mae": 2.1690687564054754,
+  "played_rmse": 3.1811978936986036,
+  "played_spearman": 0.29056675994975356,
+  "season": "2026/2027",
+  "round": 4,
+  "train_rows": 30842,
+  "test_rows": 659,
+  "played_rows": 307,
+  "shap_base_value": 1.1638650245493938,
+  "shap_reconstruction_max_error": 5.773159728050814e-15
+}

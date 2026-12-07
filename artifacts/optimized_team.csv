@@ -1,0 +1,16 @@
+﻿player,team,position,price,expected_points_5_next,expected_points_next_match,is_starting,is_captain,is_vice_captain,role
+Erling Haaland,Man City,FWD,15.5,6.138859869877795,7.132906671248489,1,1,0,Captain
+Dominic Calvert-Lewin,Leeds,FWD,6.0,5.552014095411934,6.334914810804675,1,0,1,Vice Captain
+Leif Davis,Ipswich Town,DEF,4.0,5.022006190424103,5.284944890856663,1,0,0,Starter
+Rúben dos Santos Gato Alves Dias,Man City,DEF,5.5,4.941195145593592,5.489354198600913,1,0,0,Starter
+Marc Guéhi,Man City,DEF,6.0,4.590365943095513,5.121147987028355,1,0,0,Starter
+Ryan Giles,Hull City,DEF,4.0,4.482176076001959,4.125297384785487,1,0,0,Starter
+David Raya Martín,Arsenal,GK,6.0,3.7434649762198275,3.569952662232816,1,0,0,Starter
+Pascal Groß,Brighton,MID,5.7,5.662691616802587,5.492906205265461,1,0,0,Starter
+Granit Xhaka,Sunderland,MID,5.5,5.161000014634184,3.492904249641236,1,0,0,Starter
+Bukayo Saka,Arsenal,MID,9.5,4.819376820315755,4.728186741774873,1,0,0,Starter
+Bruno Borges Fernandes,Man Utd,MID,12.0,4.67662103685233,4.799539395054426,1,0,0,Starter
+Maxim De Cuyper,Brighton,DEF,4.8,4.169899334393784,3.7761741857591664,0,0,0,Bench
+Oli McBurnie,Hull City,FWD,5.5,4.145446206281058,4.052726731389453,0,0,0,Bench
+Konstantinos Tzolakis,Hull City,GK,4.6,3.5876991796192863,3.331382396938255,0,0,0,Bench
+Vitaly Janelt,Brentford,MID,5.0,3.855477277249063,3.3686776326777434,0,0,0,Bench

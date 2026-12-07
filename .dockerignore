@@ -1,0 +1,17 @@
+# Keep the build context small and avoid baking local state into the image.
+.git
+.gitignore
+.venv
+__pycache__/
+*.py[oc]
+.pytest_cache
+.ruff_cache
+.vscode
+
+# Runtime data/state live on the mounted Azure Files share, not in the image.
+data/
+artifacts/
+
+# Local docs/infra not needed at runtime
+*.md
+!README.md
