@@ -11,11 +11,8 @@ If you only want to run the project without installing Python/uv locally, use Do
 docker run --rm `
   -v ${PWD}/data:/app/data `
   -v ${PWD}/artifacts:/app/artifacts `
-  ghcr.io/<owner>/<repo>:latest
+  ghcr.io/cabijaber/hackathon_fpl:latest
 ```
-
-Replace `<owner>/<repo>` with your GitHub repository path (for example
-`ghcr.io/cabijaber/hackathon_fpl:latest`).
 
 ## TL;DR: Predict Next Weekend
 
